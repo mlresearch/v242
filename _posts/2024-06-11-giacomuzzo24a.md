@@ -3,7 +3,7 @@ title: Lagrangian inspired polynomial estimator for black-box learning and contr
   of underactuated systems
 abstract: The Lagrangian Inspired Polynomial (LIP) estimator (Giacomuzzo et al., 2023)
   is a black-box estimator based on Gaussian Process Regression, recently presented
-  for the inverse dynamics identi- fication of Lagrangian systems. It relies on a
+  for the inverse dynamics identification of Lagrangian systems. It relies on a
   novel multi-output kernel that embeds the structure of the Euler-Lagrange equation.
   In this work, we extend its analysis to the class of underactuated robots. First,
   we show that, despite being a black-box model, the LIP allows estimating kinetic
